@@ -303,35 +303,11 @@ For ongoing operations, modify scripts to:
 -   Use timestamp columns for change detection
 -   Implement slowly changing dimensions (SCD) if needed
 
-## Submission Checklist
-
-Before submitting, ensure:
-
--   [ ] All 13 SQL files are created
--   [ ] Files are named correctly with your name
--   [ ] All scripts execute without errors
--   [ ] Comments are clear and comprehensive
--   [ ] Data quality checks pass
--   [ ] All 7 business reports produce results
--   [ ] README is updated with your information
--   [ ] Files are committed to Git repository
--   [ ] Repository link is provided
-
 ## Additional Resources
 
 -   PostgreSQL Documentation: https://www.postgresql.org/docs/
 -   Star Schema Design Best Practices
 -   SQL Window Functions Reference
 -   Data Warehousing Concepts
-
-## Contact
-
-For questions or issues:
-
--   Instructor: [Instructor Contact]
--   Email: [Your Email]
--   Repository: [Your Git Repository URL]
-
----
 
 **Note:** This implementation follows standard data warehousing practices including proper normalization for dimensions, denormalization for fact tables, and comprehensive indexing strategies for optimal query performance.
